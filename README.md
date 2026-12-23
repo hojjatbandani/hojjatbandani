@@ -27,7 +27,7 @@ I build web and mobile products end to end: Laravel backends, React and Vue fron
 
 ## Laravel code you can read
 
-<p><a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/social-media-scheduler.jpg" alt="Social Media Scheduler: a list of connected channels in a right-to-left interface, with demo data" width="100%"></a></p>
+<p><a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/projects/social-media-scheduler.jpg" alt="Social Media Scheduler, public code. Connected Instagram, YouTube, TikTok, LinkedIn and X channels in a right-to-left Persian interface, with demo data." width="100%"></a></p>
 
 **[Social Media Scheduler](https://github.com/hojjatbandani/social-media-scheduler)** plans, publishes and measures posts on six social networks, with an AI studio that drafts content for approval. Its queue-based engine is built so a lost connection never leads to a blind second post. 1,000+ automated tests.
 
