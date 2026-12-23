@@ -25,6 +25,14 @@ I build web and mobile products end to end: Laravel backends, React and Vue fron
 </tr>
 </table>
 
+## Laravel code you can read
+
+<a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/social-media-scheduler.jpg" alt="Social Media Scheduler: a list of connected channels in a right-to-left interface, with demo data" width="100%"></a>
+
+**[Social Media Scheduler](https://github.com/hojjatbandani/social-media-scheduler)** plans, publishes and measures posts on six social networks, with an AI studio that drafts content for approval. Its queue-based engine is built so a lost connection never leads to a blind second post. 1,000+ automated tests.
+
+`Laravel 12` `Vue 3` `Inertia` `Tailwind CSS` `Queues` `OAuth` `Claude API`
+
 ## Selected client and company work
 
 | Project | What I did |
