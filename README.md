@@ -27,24 +27,79 @@ I build web and mobile products end to end: Laravel backends, React and Vue fron
 
 ## Laravel code you can read
 
-<a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/social-media-scheduler.jpg" alt="Social Media Scheduler: a list of connected channels in a right-to-left interface, with demo data" width="100%"></a>
+<p><a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/social-media-scheduler.jpg" alt="Social Media Scheduler: a list of connected channels in a right-to-left interface, with demo data" width="100%"></a></p>
 
 **[Social Media Scheduler](https://github.com/hojjatbandani/social-media-scheduler)** plans, publishes and measures posts on six social networks, with an AI studio that drafts content for approval. Its queue-based engine is built so a lost connection never leads to a blind second post. 1,000+ automated tests.
 
 `Laravel 12` `Vue 3` `Inertia` `Tailwind CSS` `Queues` `OAuth` `Claude API`
 
-## Selected client and company work
+## Private projects
+
+The code for these belongs to my company and its clients, so the repositories are private and can't be opened. The screens are the real applications, filled with demo data. I'm happy to walk through any of them on a call.
+
+<p><img src="assets/projects/accounting.jpg" alt="Accounting platform, private code. The dashboard on a desktop with invoices, bills, bank and cash, and the Arabic version on a phone." width="100%"></p>
+
+**Accounting platform** for the Omani market, modelled on Odoo: invoices, bills, payments, journals, stock, purchasing, sales, expenses and point of sale, for several companies at once. Every financial write runs in one locked database transaction, and no row can point at another company's data. Arabic and English, desktop and mobile. 1,000+ automated tests.
+
+`Laravel 13` `Vue 3` `Inertia` `TypeScript` `MySQL` `Redis`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/anvil-retail.jpg" alt="Anvil Retail, private code. A till with a scanned basket on the left and a wall of grocery products on the right.">
+<h3>Anvil Retail</h3>
+<p>Till and stock system written from scratch, after I audited an older point of sale and documented 35 flaws in it. Stock is an append-only ledger, money is kept in whole minor units, and only the server decides a price.</p>
+<p><code>Laravel 13</code> <code>MySQL</code> <code>Tailwind CSS</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/boutique.jpg" alt="Boutique shop, private code. The product page in English on a desktop and the Arabic home page on a phone.">
+<h3>Boutique shop</h3>
+<p>Online store added to an existing shop system, so the website and the till share one catalogue and one stock count. Arabic and English, colour and size options, delivery rates by city, and card payment through Thawani.</p>
+<p><code>Laravel 12</code> <code>MySQL</code> <code>Thawani</code> <code>RTL</code></p>
+</td>
+</tr>
+</table>
+
+### One point of sale, adapted to four trades
+
+I took over a Laravel 6 point of sale from an earlier developer, brought it up to Laravel 12, redesigned the interface, and added branches, bank accounts, and customer and supplier payments. Each version then got what its trade needs.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/retail-pos.jpg" alt="Retail point of sale, private code, filled with a flower shop catalogue: bouquets, plants and gifts, with an invoice on the right.">
+<h3>Retail and flower shop</h3>
+<p>Carton and weighing-scale barcodes, and the day's figures on the till. Shown here with a flower shop's catalogue.</p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/restaurant-pos.jpg" alt="Restaurant point of sale, private code: an order for table T3 with menu names in English and Arabic.">
+<h3>Restaurant</h3>
+<p>Tables, takeaway and delivery, kitchen tickets and printers, online orders and shift reports. The floor plan and ordering screens are built in React.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/laundry-pos.jpg" alt="Laundry point of sale, private code: services such as dry cleaning and ironing, and a ticket with a ready date.">
+<h3>Laundry</h3>
+<p>Regular and express prices, ready dates, an order board from drop-off to pick-up, and a WhatsApp message when the order is ready.</p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/salon-pos.jpg" alt="Salon point of sale, private code: services such as hair styling and nail care, with a staff member on each line of the ticket.">
+<h3>Salon and spa</h3>
+<p>Bookings, a staff member on every service, and services and products on one ticket.</p>
+</td>
+</tr>
+</table>
+
+## More client work
 
 | Project | What I did |
 | --- | --- |
 | **Multi-branch POS and inventory**<br>Automotive, Oman | Lead architecture and delivery. Offline-first data layer (SQLite syncing to MySQL), so branches keep working through network outages. |
-| **Accounting platform**<br>Omani market | Building it in Laravel and Vue.js, covering VAT and Fawtara e-invoicing. |
 | **Queue management system**<br>Automotive service centre, Oman | Delivered a bilingual Arabic/English system that led to a repeat engagement. |
 | **Healthcare consultation platform**<br>35,000+ members | Architected the platform, which helped raise patient engagement by 85%. |
 | **Hotel reservation system** | Built the system: bookings up 65%, page loads 45% faster. |
 | **CRM re-engineering** | Absorbed a 50% spike in customers with zero downtime and 40% faster data processing. |
-
-This code belongs to clients and the company, so it stays private. I'm happy to walk through the architecture and the decisions behind it on a call.
 
 ## Tools I work with
 
