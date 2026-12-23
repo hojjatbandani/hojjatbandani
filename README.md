@@ -35,7 +35,7 @@ I build web and mobile products end to end: Laravel backends, React and Vue fron
 
 ## Private projects
 
-The code for these belongs to my company and its clients, so the repositories are private and can't be opened. The screens are the real applications, filled with demo data. I'm happy to walk through any of them on a call.
+This is commercial work. The code belongs to the company and its clients, so the repositories are private and can't be opened. The screens are the real applications, filled with demo data. I'm happy to walk through any of them on a call.
 
 <p><img src="assets/projects/accounting.jpg" alt="Accounting platform, private code. The dashboard on a desktop with invoices, bills, bank and cash, and the Arabic version on a phone." width="100%"></p>
 
@@ -52,24 +52,28 @@ The code for these belongs to my company and its clients, so the repositories ar
 <p><code>Laravel 13</code> <code>MySQL</code> <code>Tailwind CSS</code></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/projects/boutique.jpg" alt="Boutique shop, private code. The product page in English on a desktop and the Arabic home page on a phone.">
-<h3>Boutique shop</h3>
-<p>Online store added to an existing shop system, so the website and the till share one catalogue and one stock count. Arabic and English, colour and size options, delivery rates by city, and card payment through Thawani.</p>
-<p><code>Laravel 12</code> <code>MySQL</code> <code>Thawani</code> <code>RTL</code></p>
+<img src="assets/projects/queue.jpg" alt="Queue management, private code. A waiting-room board calling numbers to windows, and the Arabic kiosk where customers choose a service.">
+<h3>Queue management</h3>
+<p>Customers take a number at an Arabic or English kiosk, and the waiting-room board calls them to a window on screen and by voice. Rebuilt on Laravel 12 from an older Laravel 8 version. The delivery led to a repeat engagement.</p>
+<p><code>Laravel 12</code> <code>MySQL</code> <code>Kiosk</code> <code>RTL</code></p>
 </td>
 </tr>
 </table>
 
-### One point of sale, adapted to four trades
+### One shop system, adapted to five trades
 
-I took over a Laravel 6 point of sale from an earlier developer, brought it up to Laravel 12, redesigned the interface, and added branches, bank accounts, and customer and supplier payments. Each version then got what its trade needs.
+These started from a Laravel 6 point of sale written by an earlier developer. I brought it up to Laravel 12, redesigned the interface, and extended it for each trade.
+
+<p><img src="assets/projects/boutique.jpg" alt="Boutique shop, private code. The product page in English on a desktop and the Arabic home page on a phone." width="100%"></p>
+
+**Boutique.** An online store on top of the till, so both share one catalogue and one stock count. Arabic and English, colour and size options, delivery rates by city, and card payment through Thawani.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/projects/retail-pos.jpg" alt="Retail point of sale, private code, filled with a flower shop catalogue: bouquets, plants and gifts, with an invoice on the right.">
 <h3>Retail and flower shop</h3>
-<p>Carton and weighing-scale barcodes, and the day's figures on the till. Shown here with a flower shop's catalogue.</p>
+<p>Branches, bank accounts, customer and supplier payments, and carton and weighing-scale barcodes. Shown here with a flower shop's catalogue.</p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/projects/restaurant-pos.jpg" alt="Restaurant point of sale, private code: an order for table T3 with menu names in English and Arabic.">
@@ -96,7 +100,6 @@ I took over a Laravel 6 point of sale from an earlier developer, brought it up t
 | Project | What I did |
 | --- | --- |
 | **Multi-branch POS and inventory**<br>Automotive, Oman | Lead architecture and delivery. Offline-first data layer (SQLite syncing to MySQL), so branches keep working through network outages. |
-| **Queue management system**<br>Automotive service centre, Oman | Delivered a bilingual Arabic/English system that led to a repeat engagement. |
 | **Healthcare consultation platform**<br>35,000+ members | Architected the platform, which helped raise patient engagement by 85%. |
 | **Hotel reservation system** | Built the system: bookings up 65%, page loads 45% faster. |
 | **CRM re-engineering** | Absorbed a 50% spike in customers with zero downtime and 40% faster data processing. |
