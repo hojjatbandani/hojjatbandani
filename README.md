@@ -25,6 +25,27 @@ I build web and mobile products end to end: Laravel backends, React and Vue fron
 </tr>
 </table>
 
+## In development
+
+Two more apps of my own. Neither is released yet, and the code is private.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/tikallam.png" alt="Three Tikallam screens in Arabic: daily goals, a spoken job interview with the AI tutor, and an English for work course">
+<h3>Tikallam</h3>
+<p>AI English speaking coach for Arabic speakers. Pick a scenario, talk to a tutor that answers by voice, then see your mistakes explained in Arabic. 177 scenarios, 37 courses from A1 to C1, and 900+ automated tests.</p>
+<p><code>Flutter</code> <code>Laravel 13</code> <code>Filament</code> <code>LLM</code> <code>Speech</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/mamshooq.png" alt="Mamshooq logo with its mascot, Captain Azzam, waving, squatting and holding a plank">
+<h3>Mamshooq</h3>
+<p>Home workouts for the Gulf with Captain Azzam, an AI coach who answers questions and suggests a weekly plan. Nothing changes until the user approves it. 37 exercises and 18 programs, in Arabic and English.</p>
+<p><code>Flutter</code> <code>SQLite</code> <code>Firebase</code> <code>TypeScript</code> <code>Claude API</code></p>
+</td>
+</tr>
+</table>
+
 ## Laravel code you can read
 
 <p><a href="https://github.com/hojjatbandani/social-media-scheduler"><img src="assets/projects/social-media-scheduler.jpg" alt="Social Media Scheduler, public code. Connected Instagram, YouTube, TikTok, LinkedIn and X channels in a right-to-left Persian interface, with demo data." width="100%"></a></p>
@@ -100,8 +121,10 @@ These started from a Laravel 6 point of sale written by an earlier developer. I 
 | Project | What I did |
 | --- | --- |
 | **Multi-branch POS and inventory**<br>Automotive, Oman | Lead architecture and delivery. Offline-first data layer (SQLite syncing to MySQL), so branches keep working through network outages. |
+| **Warehouse package monitoring**<br>CCTV computer vision | Improve detection and tracking accuracy on an existing Python and YOLO pipeline that logs packages from live camera feeds. |
 | **Healthcare consultation platform**<br>35,000+ members | Architected the platform, which helped raise patient engagement by 85%. |
 | **Hotel reservation system** | Built the system: bookings up 65%, page loads 45% faster. |
+| **Hezaregan**<br>Real-estate marketplace | Listings with search and filters, agent profiles and an inquiry flow, in PHP and MySQL. |
 | **CRM re-engineering** | Absorbed a 50% spike in customers with zero downtime and 40% faster data processing. |
 
 ## Tools I work with
